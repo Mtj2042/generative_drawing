@@ -43,7 +43,7 @@ options = vision.FaceLandmarkerOptions(
 model = vision.FaceLandmarker.create_from_options(options)
 
 video_size = 160
-video = VideoInput(size=(video_size, video_size))
+video = VideoInput(1, size=(video_size, video_size))
 
 
 def setup():

@@ -20,7 +20,7 @@ def setup():
 
 def draw():
     background(bg)
-    send_osc('/value', np.sin(frame_count/100))
+    send_osc('/value', sin(frame_count/100))
 
 def received_osc(addr, val):
     global bg

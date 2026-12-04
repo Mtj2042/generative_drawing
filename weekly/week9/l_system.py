@@ -21,14 +21,14 @@ angle = 30
 iterations = 5
 length = 30
 
-# ## Koch curve/snowflake
-# rules = { 'F': 'F-F++F-F' }
-# axiom = 'F';
-# # axiom = 'F++F++F' # snowflake
-# angle = 60
+## Koch curve/snowflake
+rules = { 'F': 'F-F++F-F' }
+axiom = 'F';
+# axiom = 'F++F++F' # snowflake
+angle = 60
 
-# iterations = 5
-# length = 10
+iterations = int(random(20))
+length = 10
 
 ## Bush
 # rules = {'F': 'FF+[+F-F-F]-[-F+F+F]' }

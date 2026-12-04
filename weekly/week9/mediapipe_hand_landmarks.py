@@ -30,7 +30,7 @@ options = vision.HandLandmarkerOptions(base_options=base_options, num_hands=2)
 model = vision.HandLandmarker.create_from_options(options)
 
 video_size = 512
-video = VideoInput(3, size=(video_size, video_size))
+video = VideoInput(1, size=(video_size, video_size))
 
 
 def setup():
