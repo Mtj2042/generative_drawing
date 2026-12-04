@@ -1,14 +1,7 @@
 {
     "params": {
-        "seed": 7
+        "seed": 10
     },
-    "presets": {
-        "7": {
-            "seed": 7
-        },
-        "655": {
-            "seed": 655
-        }
-    },
+    "presets": {},
     "aux": {}
 }
