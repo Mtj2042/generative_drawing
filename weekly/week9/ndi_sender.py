@@ -48,16 +48,22 @@ def setup():
 
 
 def draw():
-    background(0)
+    background(255)
     translate(center)
     rect_mode(CENTER)
     rotate(frame_count * 0.01)
-    n = 12
+    n = 20
     for i in range(n):
-        w = remap(i, 0, n - 1, width, 20)
-        v = sin(frame_count * 0.05 + i * 0.8) * 0.5 + 0.5
-        fill(v * 255)
-        square(0, 0, w)
+        w = remap(i, 0, n - 1, width, random(100))
+        v = sin(frame_count * 100 + i * 10) * 0.7 + 0.2
+
+        fill(v * 255, 100)
+        # circle(0, 150, w)
+        # circle(0, 150, w)
+        # fill(v, 100)
+        # rect(0, 150, w/random(1), w)
+
+        circle(v, v, w/2)
 
     # Send frame via NDI
     send_ndi()
